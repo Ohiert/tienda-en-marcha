@@ -151,3 +151,14 @@ a  { color: inherit; text-decoration: none; transition: color .16s var(--ease); 
   .nav__enl .btn { margin-top: .9rem; }
   .pie__int { flex-direction: column; align-items: flex-start; }
 }
+
+/* Correo de contacto sobre fondo oscuro */
+.correo {
+  color: var(--papel);
+  font-weight: 600;
+  border-bottom: 2px solid var(--acento);
+  padding-bottom: 2px;
+  transition: color .16s var(--ease), border-color .16s var(--ease);
+}
+
+.correo:hover { color: #fff; border-color: var(--papel); }
